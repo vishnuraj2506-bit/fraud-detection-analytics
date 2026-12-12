@@ -1,0 +1,67 @@
+# Credit Card Fraud Detection Analytics
+
+## Project Overview
+An end-to-end Data Analytics project focused on identifying patterns in credit card transactions and understanding fraudulent transaction behaviour using Python, PostgreSQL, SQL, and Power BI.
+
+## Objectives
+- Analyse credit card transaction data.
+- Identify fraudulent transaction patterns.
+- Compare legitimate and fraudulent transactions.
+- Analyse transaction amounts and elapsed-time trends.
+- Build an interactive Power BI dashboard.
+
+## Technologies Used
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **Database:** PostgreSQL
+- **SQL:** Aggregations, CTEs, Window Functions, Views
+- **Visualisation:** Power BI
+- **Tools:** VS Code, pgAdmin, Git, GitHub
+
+## Dataset
+European Credit Card Fraud Detection dataset from Kaggle.
+
+- Total transactions: 284,807
+- Legitimate transactions: 284,315
+- Fraudulent transactions: 492
+- Fraud rate: 0.173%
+
+Dataset: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+The original CSV is not included in this repository. Download it from Kaggle and place `creditcard.csv` inside the `dataset/` folder before running the analysis.
+
+## Key Findings
+- Fraudulent transactions have a higher average transaction amount than legitimate transactions.
+- Average legitimate transaction amount: 88.29
+- Average fraudulent transaction amount: 122.21
+- Total fraudulent transaction amount: 60,127.97
+- Fraud represents approximately 0.173% of all transactions.
+
+## Project Structure
+```text
+Fraud-Detection-Analytics/
+├── dashboards/
+├── dataset/
+├── notebooks/
+├── reports/
+├── sql/
+├── .gitignore
+└── requirements.txt
+```
+
+## Dashboard
+The Power BI dashboard analyses:
+- Total transactions
+- Fraudulent transactions
+- Legitimate transactions
+- Fraud rate
+- Transaction amount comparisons
+- Fraud trends over elapsed time
+- Fraud amount categories
+
+## Important Note
+This project focuses on exploratory data analysis, SQL-based analysis, and business intelligence. It does not currently implement a machine-learning fraud prediction model.
+
+## Author
+**Vishnu Raj V**
+
+B.Tech – Artificial Intelligence and Data Science
